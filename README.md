@@ -1,16 +1,18 @@
-## Hi there 👋
+# Cinian Studios
 
-<!--
-**CinianStudios/CinianStudios** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cinian Studios Inc. is a global technology company based in Cambridge, Ontario, Canada. We design, build and operate software, websites and online commerce used around the world.
 
-Here are some ideas to get you started:
+Our team also builds trust and verification tools for AI and online business:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ChainReceipt](https://chainreceipt.link)**: verified, tamper-evident receipts for AI output, and permission slips for AI agents.
+- **[ChainRecord](https://chainrecord.link)**: verified, blockchain-sealed customer reviews for small businesses.
+- **[AI Pillar Hub](https://aipillarhub.com)**: a curated directory of AI tools.
+
+[cinianstudios.com](https://cinianstudios.com)
+
+
+
+
+
+
+
