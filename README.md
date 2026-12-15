@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" alt="Cinian Studios logo" width="120"></p>
+
 # Cinian Studios
 
 Cinian Studios Inc. is a global technology company based in Cambridge, Ontario, Canada. We design, build and operate software, websites and online commerce used around the world.
