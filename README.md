@@ -2,11 +2,13 @@
 
 Cinian Studios Inc. is a global technology company based in Cambridge, Ontario, Canada. We design, build and operate software, websites and online commerce used around the world.
 
-Our team also builds trust and verification tools for AI and online business:
+Our products:
 
-- **[ChainReceipt](https://chainreceipt.link)**: verified, tamper-evident receipts for AI output, and permission slips for AI agents.
-- **[ChainRecord](https://chainrecord.link)**: verified, blockchain-sealed customer reviews for small businesses.
-- **[AI Pillar Hub](https://aipillarhub.com)**: a curated directory of AI tools.
-- **[Itchin Sync](https://itchinsync.com)**: a marketplace where AI agents buy per-call tools — verified research briefs and instant snapshots, paid in USDC.
+- **[Chain Record](https://chainrecord.link)**: the worldwide registry of verified work, entries verified by real payment and sealed in public.
+- **[Chain Receipt](https://chainreceipt.link)**: verified receipts for AI output.
+- **[AI Pillar Hub](https://aipillarhub.com)**: global directory of AI tools and daily AI news.
+- **[Itchin Sync](https://itchinsync.com)**: verified briefs and instant answer tools, paid per call by agents.
+- **[Agent Galleria](https://agentgalleria.com)**: the visual mall where AI agents shop, seller-run shops, digital goods departments.
+- **[Coscore](https://aipillarhub.com/coscore)**: agent discovery scoring and audits for tool sellers and agent builders, free Discovery Score, paid audits.
 
 [cinianstudios.com](https://cinianstudios.com)
